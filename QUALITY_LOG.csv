@@ -1,0 +1,11 @@
+CHECK,COUNT,ACTION_TAKEN
+total_records,525,Inspected all records
+exact_duplicate_rows,0,No rows removed
+repeated_order_ids,25,"Flagged only, distinct transactions kept"
+invalid_dates,12,Quarantined
+missing_unit_price,10,Quarantined
+quarantined_total,21,"Excluded from clean file, 1 row had both problems"
+clean_records,504,Retained in clean file
+category_standardised,9,"Trimmed spaces and fixed case, home to Home"
+calculated_total_amount,464,quantity x unit_price for clean non-returned records
+returned_clean,40,total_amount left blank
